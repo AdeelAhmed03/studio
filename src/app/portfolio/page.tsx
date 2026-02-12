@@ -12,10 +12,10 @@ export default function PortfolioPage() {
           <div className="text-center mb-16">
             <Badge variant="outline" className="mb-4 text-sm font-semibold border-accent text-accent">My Work</Badge>
             <h1 className="font-headline text-4xl md:text-6xl font-extrabold tracking-tight">
-              A Collection of My Best Work
+              My Technical Focus
             </h1>
             <p className="mt-6 max-w-2xl mx-auto text-lg text-muted-foreground">
-              Here's a glimpse into the projects I've passionately built. Each one is a story of a problem solved and a vision realized.
+              Here's a glimpse into my work, categorized by technical focus: Intelligence, Analytics, and Development.
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -31,8 +31,8 @@ export default function PortfolioPage() {
                         className="w-full h-60 object-cover transition-transform duration-500 ease-in-out group-hover:scale-105"
                     />
                     <div className="p-6 bg-card">
-                        <h3 className="text-xl font-bold mb-2">Project {index + 1}</h3>
-                        <p className="text-muted-foreground line-clamp-2">{project.description}</p>
+                        <h3 className="text-xl font-bold mb-2">{project.title}</h3>
+                        <p className="text-muted-foreground line-clamp-3">{project.description}</p>
                     </div>
                     <div className="absolute top-4 right-4 p-2 bg-card/50 backdrop-blur-sm rounded-full opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all duration-300">
                         <ArrowUpRight className="text-foreground" />

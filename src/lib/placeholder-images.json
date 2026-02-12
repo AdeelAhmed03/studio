@@ -2,39 +2,45 @@
   "placeholderImages": [
     {
       "id": "project-1",
-      "description": "A sleek and modern web application for project management.",
-      "imageUrl": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3ZWIlMjBhcHBsaWNhdGlvbnxlbnwwfHx8fDE3NzA3OTQzMTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "web application"
+      "title": "Agentic Intelligence",
+      "description": "Developing Agentic workflows that utilize LLMs to perform task-oriented software functions.",
+      "imageUrl": "https://images.unsplash.com/photo-1677756119517-756a188d2d94?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxBSSUyMGFnZW50fGVufDB8fHx8MTc0MDIzMTI5MXww&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "AI agent"
     },
     {
       "id": "project-2",
-      "description": "An e-commerce platform with a clean user interface.",
-      "imageUrl": "https://images.unsplash.com/photo-1768987439371-d073ce176cf6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxlY29tbWVyY2UlMjBwbGF0Zm9ybXxlbnwwfHx8fDE3NzA4MjA2NzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "ecommerce platform"
+      "title": "Data Analytics",
+      "description": "Engineered data transformation pipelines that clean and visualize complex datasets to guide marketing and operational shifts.",
+      "imageUrl": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkYXNoYm9hcmQlMjB1aXxlbnwwfHx8fDE3NzA4MDQwMzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "data analytics"
     },
     {
       "id": "project-3",
-      "description": "A mobile app for tracking fitness goals and progress.",
-      "imageUrl": "https://images.unsplash.com/photo-1542641728-6ca359b085f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtb2JpbGUlMjBhcHB8ZW58MHx8fHwxNzcwODczOTgxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "mobile app"
+      "title": "Software Development",
+      "description": "Architecting software solutions from the ground up, moving from initial specification to final deployment.",
+      "imageUrl": "https://images.unsplash.com/photo-1542831371-29b0f74f9713?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzb2Z0d2FyZSUyMGRldmVsb3BtZW50fGVufDB8fHx8MTc0MDIzMTM1N3ww&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "software development"
     },
     {
       "id": "project-4",
-      "description": "A corporate website for a leading financial services company.",
-      "imageUrl": "https://images.unsplash.com/photo-1761735486549-5c2b19dfed09?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y29ycG9yYXRlJTIwd2Vic2l0ZXxlbnwwfHx8fDE3NzA4ODE2NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "corporate website"
+      "title": "Machine Learning Models",
+      "description": "Building and deploying supervised learning models for classification and regression tasks.",
+      "imageUrl": "https://images.unsplash.com/photo-1704644994273-7a1396a3a4e1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtYWNoaW5lJTIwbGVhcm5pbmclMjBtb2RlbHxlbnwwfHx8fDE3NDAyMzE0MTJ8MA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "machine learning"
     },
     {
       "id": "project-5",
-      "description": "A creative portfolio for a digital artist.",
-      "imageUrl": "https://images.unsplash.com/photo-1564917380596-cef4a39f39c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjcmVhdGl2ZSUyMHBvcnRmb2xpb3xlbnwwfHx8fDE3NzA4ODE2NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "creative portfolio"
+      "title": "Spec-Driven Design",
+      "description": "Creating detailed technical specifications that drive project execution and ensure alignment with business goals.",
+      "imageUrl": "https://images.unsplash.com/photo-1517048676732-d65bc937f952?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0ZWNobmljYWwlMjBwbGFubmluZ3xlbnwwfHx8fDE3NDAyMzE0NDl8MA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "technical planning"
     },
     {
       "id": "project-6",
+      "title": "Full-Stack Web Solutions",
       "description": "A dashboard UI for data analytics.",
-      "imageUrl": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkYXNoYm9hcmQlMjB1aXxlbnwwfHx8fDE3NzA4MDQwMzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "dashboard ui"
+      "imageUrl": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3ZWIlMjBhcHBsaWNhdGlvbnxlbnwwfHx8fDE3NzA3OTQzMTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "web application"
     }
   ]
 }

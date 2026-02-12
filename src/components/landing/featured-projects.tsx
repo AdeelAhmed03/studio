@@ -52,10 +52,10 @@ export default function FeaturedProjects() {
             <div className="container mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="text-center mb-16 section-header">
                     <h2 className="font-headline text-4xl md:text-5xl font-extrabold tracking-tight">
-                        Featured Projects
+                        Featured Work
                     </h2>
                     <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-                        A selection of my work that showcases my skills and creativity.
+                        A selection of my work that showcases my technical focus.
                     </p>
                 </div>
                 <div className="projects-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -71,7 +71,7 @@ export default function FeaturedProjects() {
                                     className="w-full h-60 object-cover transition-transform duration-500 ease-in-out group-hover:scale-105"
                                 />
                                 <div className="p-6 bg-card">
-                                    <h3 className="text-xl font-bold mb-2">Project {index + 1}</h3>
+                                    <h3 className="text-xl font-bold mb-2">{project.title}</h3>
                                     <p className="text-muted-foreground line-clamp-2">{project.description}</p>
                                 </div>
                                 <div className="absolute top-4 right-4 p-2 bg-card/50 backdrop-blur-sm rounded-full opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all duration-300">

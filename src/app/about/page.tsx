@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import { Badge } from '@/components/ui/badge';
+import { GraduationCap, Award } from 'lucide-react';
 
 export default function AboutPage() {
   return (
@@ -9,15 +10,12 @@ export default function AboutPage() {
           <div className="text-center mb-16">
             <Badge variant="outline" className="mb-4 text-sm font-semibold border-accent text-accent">About Me</Badge>
             <h1 className="font-headline text-4xl md:text-6xl font-extrabold tracking-tight">
-              A Passion for Building Dynamic Web Applications
+              Architecting the Future of Agentic Systems
             </h1>
-            <p className="mt-6 max-w-2xl mx-auto text-lg text-muted-foreground">
-              Discover the story, skills, and passion behind my work as a MERN Stack Developer.
-            </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-12 items-start">
-            <div className="md:col-span-1">
+            <div className="md:col-span-1 space-y-8">
               <div className="relative w-full aspect-square rounded-full overflow-hidden shadow-lg border-4 border-accent/20 transition-all duration-300 hover:shadow-2xl hover:scale-105">
                 <Image
                   src="https://i.pravatar.cc/500?u=adeel-ahmed"
@@ -27,19 +25,31 @@ export default function AboutPage() {
                   data-ai-hint="professional portrait"
                 />
               </div>
+              <div className="space-y-6">
+                <div>
+                    <h3 className="font-semibold text-lg mb-2 flex items-center gap-2"><GraduationCap className="text-accent"/> Education</h3>
+                    <p className="text-muted-foreground">BS in Computer Science at Ziauddin University (2024–2026).</p>
+                    <p className="text-muted-foreground">Agentic AI Engineering at GIAIC & PIAIC (2024–2027).</p>
+                </div>
+                <div>
+                    <h3 className="font-semibold text-lg mb-2 flex items-center gap-2"><Award className="text-accent"/> Certifications</h3>
+                    <p className="text-muted-foreground">Google Data Analytics Specialization</p>
+                    <p className="text-muted-foreground">Supervised Machine Learning: Regression and Classification</p>
+                </div>
+              </div>
             </div>
             <div className="md:col-span-2 space-y-6 text-lg text-foreground/80">
               <p>
-                Hello! I'm Adeel Ahmed, an experienced MERN Stack Developer with a passion for creating dynamic and responsive web applications. I am proficient in both front-end and back-end development, with a strong focus on building efficient and scalable solutions.
+                I am a Software Developer and Agentic AI Engineer based in Karachi, dedicated to building software that doesn't just run—it thinks. My journey is defined by a deep curiosity for how data-driven insights can be transformed into autonomous, scalable solutions.
               </p>
               <p>
-                My journey into web development started with a fascination for how the modern web works. This curiosity quickly grew into a career where I could combine my problem-solving skills with my love for building great user experiences. I thrive on turning complex problems into simple, beautiful, and functional applications.
+                Currently pursuing a degree in Computer Science at Ziauddin University and specialized training in Agentic AI, I bridge the gap between traditional software architecture and modern artificial intelligence.
               </p>
               <p>
-                I specialize in the MERN stack (MongoDB, Express, React, and Node.js), and I'm highly proficient with technologies like Next.js, TypeScript, and Tailwind CSS. I believe in lifelong learning and constantly explore new technologies to stay at the forefront of the ever-evolving web landscape.
+                I specialize in Spec-Driven Development, ensuring that every line of code serves a clear business purpose and meets rigorous technical standards. Whether I am optimizing data pipelines or architecting AI agents, my goal is to create technology that solves real-world problems with precision.
               </p>
-              <p>
-                When I'm not coding, you can find me exploring new tech blogs, contributing to open source, or working on personal projects that push my creative boundaries.
+               <p>
+                My professional philosophy is centered on building scalable and data-informed software. I have a passion for staying at the forefront of the evolving tech landscape in Pakistan and leveraging cutting-edge tools to deliver impactful results.
               </p>
             </div>
           </div>

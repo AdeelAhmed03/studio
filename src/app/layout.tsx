@@ -14,8 +14,8 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: 'Adeel Ahmed | MERN Stack Developer',
-  description: 'Portfolio of Adeel Ahmed, a MERN Stack Developer specializing in building modern web applications.',
+  title: 'Adeel Ahmed | Agentic AI Engineer & Software Developer',
+  description: 'Portfolio of Adeel Ahmed, an Agentic AI Engineer & Software Developer building intelligent, spec-driven systems.',
 };
 
 export default function RootLayout({

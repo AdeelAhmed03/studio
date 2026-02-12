@@ -8,6 +8,10 @@ import {
   Linkedin,
   Twitter,
   Settings,
+  BrainCircuit,
+  DatabaseZap,
+  BarChart,
+  FunctionSquare
 } from 'lucide-react';
 
 export const navLinks = [
@@ -19,76 +23,76 @@ export const navLinks = [
 ];
 
 export const techStack = [
+  { name: 'Agentic AI', icon: BrainCircuit },
   { name: 'React', icon: Code },
   { name: 'Next.js', icon: Code },
-  { name: 'Node.js', icon: Server },
-  { name: 'Express.js', icon: Server },
-  { name: 'MongoDB', icon: Database },
-  { name: 'Tailwind CSS', icon: Palette },
+  { name: 'SQL', icon: Database },
+  { name: 'Tableau', icon: BarChart },
+  { name: 'R', icon: FunctionSquare },
 ];
 
 export const services = [
   {
-    icon: Code,
-    title: 'Frontend Development',
-    description: 'Building beautiful, responsive, and high-performance user interfaces with React and Next.js.',
-  },
-  {
-    icon: Server,
-    title: 'Backend Development',
-    description: 'Creating robust and scalable server-side applications and APIs using Node.js and Express.',
-  },
-  {
-    icon: Globe,
-    title: 'Full-Stack Applications',
-    description: 'Developing end-to-end MERN stack applications, from the database to the user interface.',
+    icon: BrainCircuit,
+    title: 'Agentic AI Engineering',
+    description: 'Designing and deploying autonomous AI agents and workflows that automate complex decision-making processes.',
   },
   {
     icon: Code,
-    title: 'API Development',
-    description: 'Designing and building RESTful APIs to connect your frontend to backend services.',
+    title: 'Full-Stack Software Development',
+    description: 'Building robust, scalable web applications and software systems with a focus on clean, maintainable code.',
   },
   {
-    icon: Database,
-    title: 'Database Management',
-    description: 'Working with MongoDB to design schemas and manage data effectively for your applications.',
+    icon: DatabaseZap,
+    title: 'Data Science & Analytics',
+    description: 'Transforming raw data into actionable strategies using SQL, R, and Tableau to inform product development.',
+  },
+  {
+    icon: FunctionSquare,
+    title: 'Machine Learning Integration',
+    description: 'Implementing supervised learning models, including regression and classification, to add predictive power to applications.',
   },
   {
     icon: Settings,
-    title: 'Web Maintenance',
-    description: 'Providing ongoing support and maintenance to ensure your applications are running smoothly.',
+    title: 'Spec-Driven Design',
+    description: 'Drafting and executing technical specifications to ensure software projects are delivered on time and according to business logic.',
+  },
+  {
+    icon: Globe,
+    title: 'Web Solutions',
+    description: 'Architecting comprehensive web solutions that are scalable, data-informed, and ready for the future.',
   },
 ];
 
 export const skills = [
-  { name: 'JavaScript/TypeScript', level: 95 },
-  { name: 'React / Next.js', level: 90 },
-  { name: 'Node.js / Express.js', level: 85 },
-  { name: 'MongoDB', level: 88 },
-  { name: 'Tailwind CSS', level: 90 },
-  { name: 'RESTful APIs', level: 85 },
+    { name: 'Agentic AI', level: 90 },
+    { name: 'Software Development (React/Next.js)', level: 95 },
+    { name: 'Spec-Driven Design', level: 85 },
+    { name: 'Data Science (SQL, R, Tableau)', level: 88 },
+    { name: 'Supervised Machine Learning', level: 80 },
+    { name: 'Business Development & Insights', level: 75 },
 ];
 
 export const processSteps = [
     {
       step: 1,
-      title: 'Discovery & Strategy',
-      description: 'We start by understanding your goals, audience, and project requirements to create a solid strategic foundation.',
+      title: 'Specification & Strategy',
+      description: 'We define clear business objectives and technical requirements, creating a strategic spec for development.',
     },
     {
       step: 2,
-      title: 'Design & Prototyping',
-      description: 'I design wireframes and mockups, focusing on creating an intuitive and appealing user experience.',
+      title: 'System Architecture',
+      description: 'I design a scalable and robust architecture, whether for a data pipeline or a full-stack application.',
     },
     {
       step: 3,
-      title: 'Development & Launch',
-      description: 'The approved design is brought to life with clean, efficient code. After rigorous testing, your project is deployed.',
+      title: 'Development & Integration',
+      description: 'Building out the features with clean code, integrating AI models and data sources as needed.',
     },
     {
       step: 4,
-      title: 'Support & Growth',
-      description: 'I provide ongoing support and can help with future updates, ensuring your project continues to succeed.',
+      title: 'Deployment & Optimization',
+      description: 'After rigorous testing, the system is deployed. I provide ongoing support to optimize and scale.',
     },
   ];
 
@@ -114,7 +118,7 @@ export const testimonials = [
 ];
 
 export const socialLinks = [
-    { name: 'GitHub', icon: Github, href: '#' },
+    { name: 'GitHub', icon: Github, href: 'https://github.com/' },
     { name: 'LinkedIn', icon: Linkedin, href: 'https://www.linkedin.com/in/adeel-ahmed-004002279' },
     { name: 'Twitter', icon: Twitter, href: '#' },
 ];

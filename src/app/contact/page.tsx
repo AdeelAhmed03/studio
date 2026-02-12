@@ -1,6 +1,6 @@
 import { Badge } from '@/components/ui/badge';
 import ContactForm from '@/components/contact/contact-form';
-import { Mail, Phone } from 'lucide-react';
+import { Mail, Phone, MapPin } from 'lucide-react';
 
 export default function ContactPage() {
   return (
@@ -10,10 +10,10 @@ export default function ContactPage() {
           <div className="text-center mb-16">
             <Badge variant="outline" className="mb-4 text-sm font-semibold border-accent text-accent">Contact</Badge>
             <h1 className="font-headline text-4xl md:text-6xl font-extrabold tracking-tight">
-              Let's Build Something Great
+              Let’s Build Something Intelligent
             </h1>
             <p className="mt-6 max-w-2xl mx-auto text-lg text-muted-foreground">
-              Have a project in mind or just want to say hello? Drop me a line.
+              I am always open to discussing new opportunities in AI Research, Software Engineering, or Data Strategy.
             </p>
           </div>
           
@@ -26,8 +26,8 @@ export default function ContactPage() {
                       </div>
                       <div>
                           <h3 className="text-xl font-semibold">Email</h3>
-                          <p className="text-muted-foreground">Get in touch via email for a quick response.</p>
-                          <a href="mailto:adeel.ahmed@example.dev" className="text-accent font-medium hover:underline">adeel.ahmed@example.dev</a>
+                          <p className="text-muted-foreground">Get in touch via email.</p>
+                          <a href="mailto:adeelabro007@gmail.com" className="text-accent font-medium hover:underline">adeelabro007@gmail.com</a>
                       </div>
                   </div>
                 </div>
@@ -38,8 +38,19 @@ export default function ContactPage() {
                       </div>
                       <div>
                           <h3 className="text-xl font-semibold">Phone</h3>
-                          <p className="text-muted-foreground">Feel free to call me during business hours.</p>
-                          <a href="tel:+1234567890" className="text-accent font-medium hover:underline">+1 (234) 567-890</a>
+                          <p className="text-muted-foreground">Feel free to call me.</p>
+                          <a href="tel:03272059671" className="text-accent font-medium hover:underline">0327 2059671</a>
+                      </div>
+                  </div>
+                </div>
+                 <div className="group rounded-3xl bg-card/50 backdrop-blur-sm border border-accent/10 shadow-sm transition-all duration-300 hover:shadow-xl hover:border-accent/30 hover:-translate-y-2 p-8">
+                   <div className="flex items-start gap-4">
+                      <div className="flex-shrink-0 w-12 h-12 bg-accent/10 text-accent rounded-full flex items-center justify-center group-hover:bg-accent group-hover:text-primary-foreground transition-colors duration-300">
+                          <MapPin className="w-6 h-6" />
+                      </div>
+                      <div>
+                          <h3 className="text-xl font-semibold">Location</h3>
+                          <p className="text-muted-foreground">Landhi Korangi, Karachi, Pakistan</p>
                       </div>
                   </div>
                 </div>

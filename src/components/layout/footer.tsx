@@ -18,9 +18,9 @@ export default function Footer() {
         <div className="flex flex-col md:flex-row justify-between items-center gap-8">
           <div className="text-center md:text-left">
             <Link href="/" className="text-3xl font-bold tracking-wider mb-2 block">
-              Adeel
+              Adeel Ahmed
             </Link>
-            <p className="text-muted-foreground">MERN Stack Developer</p>
+            <p className="text-muted-foreground">Agentic AI Engineer & Software Developer</p>
           </div>
           
           <nav className="flex flex-wrap justify-center gap-4">
