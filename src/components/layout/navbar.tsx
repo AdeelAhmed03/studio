@@ -10,6 +10,7 @@ import { useGSAP } from '@gsap/react';
 import { Button } from '@/components/ui/button';
 import { navLinks } from '@/lib/data';
 import { cn } from '@/lib/utils';
+import { ModeToggle } from './mode-toggle';
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -73,9 +74,13 @@ export default function Navbar() {
                   Hire Me
                 </Button>
               </Link>
+              <div className="ml-2">
+                <ModeToggle />
+              </div>
           </nav>
           
-          <div className="md:hidden">
+          <div className="md:hidden flex items-center gap-2">
+            <ModeToggle />
             <Button
               variant="ghost"
               size="icon"
