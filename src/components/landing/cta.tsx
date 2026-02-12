@@ -30,7 +30,7 @@ export default function Cta() {
   return (
     <section className="py-20 sm:py-28">
         <div ref={container} className="container mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="relative text-center p-12 md:p-20 rounded-3xl overflow-hidden bg-gradient-to-br from-accent/30 to-blue-300/30 backdrop-blur-xl border border-white/20 shadow-lg">
+            <div className="relative text-center p-12 md:p-20 rounded-3xl overflow-hidden bg-gradient-to-br from-accent/30 to-blue-300/30 backdrop-blur-xl border border-white/20 shadow-lg transition-all duration-300 hover:shadow-2xl hover:scale-[1.01]">
                 <div className="absolute inset-0 bg-grid-slate-100/40 [mask-image:radial-gradient(ellipse_at_center,white,transparent_50%)]"></div>
                 <div className="relative">
                     <h2 className="font-headline text-4xl md:text-5xl font-extrabold tracking-tight text-foreground">

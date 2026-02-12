@@ -21,7 +21,7 @@ export default function PortfolioPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {PlaceHolderImages.map((project, index) => (
               <div key={project.id} className="group block">
-                <div className="relative overflow-hidden rounded-3xl bg-card border border-accent/10 shadow-sm transition-all duration-300 hover:shadow-2xl hover:border-accent/30">
+                <div className="relative overflow-hidden rounded-3xl bg-card border border-accent/10 shadow-sm transition-all duration-300 hover:shadow-2xl hover:border-accent/30 group-hover:-translate-y-2">
                     <Image
                         src={project.imageUrl}
                         alt={project.description}

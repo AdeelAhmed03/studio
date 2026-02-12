@@ -57,7 +57,7 @@ export default function Testimonials() {
             {testimonials.map((testimonial, index) => (
               <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/2">
                 <div className="p-1">
-                  <Card className="h-full bg-card/50 backdrop-blur-sm border border-accent/10 shadow-sm rounded-3xl">
+                  <Card className="h-full bg-card/50 backdrop-blur-sm border border-accent/10 shadow-sm rounded-3xl transition-all duration-300 hover:shadow-xl hover:border-accent/30 hover:-translate-y-2">
                     <CardContent className="flex flex-col justify-between h-full p-8">
                         <div>
                             <div className="flex gap-1 mb-4 text-yellow-400">

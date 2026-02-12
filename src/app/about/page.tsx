@@ -18,7 +18,7 @@ export default function AboutPage() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-12 items-start">
             <div className="md:col-span-1">
-              <div className="relative w-full aspect-square rounded-full overflow-hidden shadow-lg border-4 border-accent/20">
+              <div className="relative w-full aspect-square rounded-full overflow-hidden shadow-lg border-4 border-accent/20 transition-all duration-300 hover:shadow-2xl hover:scale-105">
                 <Image
                   src="https://i.pravatar.cc/500?img=7"
                   alt="My Portrait"

@@ -56,7 +56,7 @@ export default function Process() {
         </div>
         <div className="process-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {processSteps.map((step) => (
-            <div key={step.step} className="process-step text-center p-8 rounded-3xl bg-card/50 backdrop-blur-sm border border-accent/10 shadow-sm transition-all duration-300 hover:shadow-xl hover:border-accent/30 hover:-translate-y-1">
+            <div key={step.step} className="process-step text-center p-8 rounded-3xl bg-card/50 backdrop-blur-sm border border-accent/10 shadow-sm transition-all duration-300 hover:shadow-xl hover:border-accent/30 hover:-translate-y-2">
               <div className="flex items-center justify-center mb-5">
                 <div className="w-16 h-16 rounded-full bg-accent/10 text-accent flex items-center justify-center text-3xl font-bold">
                   {step.step}

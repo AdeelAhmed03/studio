@@ -36,7 +36,7 @@ export default function TechStack() {
           {techStack.map(({ name, icon: Icon }, index) => (
             <div
               key={index}
-              className="tech-card flex flex-col items-center justify-center gap-3 p-6 rounded-2xl bg-white/50 backdrop-blur-sm border border-accent/10 shadow-sm transition-all duration-300 hover:shadow-lg hover:border-accent/30 hover:-translate-y-1"
+              className="tech-card flex flex-col items-center justify-center gap-3 p-6 rounded-2xl bg-white/50 backdrop-blur-sm border border-accent/10 shadow-sm transition-all duration-300 hover:shadow-lg hover:border-accent/30 hover:-translate-y-2"
             >
               <Icon className="h-8 w-8 text-accent" />
               <span className="font-medium text-sm">{name}</span>
