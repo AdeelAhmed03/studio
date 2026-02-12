@@ -27,7 +27,7 @@ export default function ContactPage() {
                       <div>
                           <h3 className="text-xl font-semibold">Email</h3>
                           <p className="text-muted-foreground">Get in touch via email for a quick response.</p>
-                          <a href="mailto:hello@luminary.dev" className="text-accent font-medium hover:underline">hello@luminary.dev</a>
+                          <a href="mailto:adeel.ahmed@example.dev" className="text-accent font-medium hover:underline">adeel.ahmed@example.dev</a>
                       </div>
                   </div>
                 </div>

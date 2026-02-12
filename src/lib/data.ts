@@ -3,11 +3,11 @@ import {
   Globe,
   Palette,
   Server,
-  Smartphone,
-  TrendingUp,
+  Database,
   Github,
   Linkedin,
   Twitter,
+  Settings,
 } from 'lucide-react';
 
 export const navLinks = [
@@ -21,52 +21,52 @@ export const navLinks = [
 export const techStack = [
   { name: 'React', icon: Code },
   { name: 'Next.js', icon: Code },
-  { name: 'TypeScript', icon: Code },
-  { name: 'Tailwind CSS', icon: Palette },
   { name: 'Node.js', icon: Server },
-  { name: 'GSAP', icon: TrendingUp },
+  { name: 'Express.js', icon: Server },
+  { name: 'MongoDB', icon: Database },
+  { name: 'Tailwind CSS', icon: Palette },
 ];
 
 export const services = [
   {
-    icon: Globe,
-    title: 'Web Development',
-    description: 'Building responsive, high-performance websites from scratch with modern technologies.',
-  },
-  {
-    icon: Smartphone,
-    title: 'App Development',
-    description: 'Creating intuitive and engaging mobile applications for both iOS and Android platforms.',
-  },
-  {
-    icon: Palette,
-    title: 'UI/UX Design',
-    description: 'Designing user-centric interfaces that are both beautiful and easy to use.',
+    icon: Code,
+    title: 'Frontend Development',
+    description: 'Building beautiful, responsive, and high-performance user interfaces with React and Next.js.',
   },
   {
     icon: Server,
-    title: 'Backend Solutions',
-    description: 'Developing robust and scalable server-side logic and APIs to power your applications.',
+    title: 'Backend Development',
+    description: 'Creating robust and scalable server-side applications and APIs using Node.js and Express.',
   },
   {
-    icon: TrendingUp,
-    title: 'SEO Optimization',
-    description: 'Improving your website’s visibility on search engines to attract more organic traffic.',
+    icon: Globe,
+    title: 'Full-Stack Applications',
+    description: 'Developing end-to-end MERN stack applications, from the database to the user interface.',
   },
   {
     icon: Code,
-    title: 'Custom Solutions',
-    description: 'Providing tailored development services to meet your unique business needs.',
+    title: 'API Development',
+    description: 'Designing and building RESTful APIs to connect your frontend to backend services.',
+  },
+  {
+    icon: Database,
+    title: 'Database Management',
+    description: 'Working with MongoDB to design schemas and manage data effectively for your applications.',
+  },
+  {
+    icon: Settings,
+    title: 'Web Maintenance',
+    description: 'Providing ongoing support and maintenance to ensure your applications are running smoothly.',
   },
 ];
 
 export const skills = [
-  { name: 'Frontend Development', level: 95 },
-  { name: 'Backend Development', level: 85 },
-  { name: 'UI/UX Design', level: 90 },
-  { name: 'Mobile App Development', level: 80 },
-  { name: 'Database Management', level: 88 },
-  { name: 'DevOps', level: 75 },
+  { name: 'JavaScript/TypeScript', level: 95 },
+  { name: 'React / Next.js', level: 90 },
+  { name: 'Node.js / Express.js', level: 85 },
+  { name: 'MongoDB', level: 88 },
+  { name: 'Tailwind CSS', level: 90 },
+  { name: 'RESTful APIs', level: 85 },
 ];
 
 export const processSteps = [
@@ -78,35 +78,35 @@ export const processSteps = [
     {
       step: 2,
       title: 'Design & Prototyping',
-      description: 'I design wireframes and high-fidelity mockups, focusing on creating an intuitive and visually appealing user experience.',
+      description: 'I design wireframes and mockups, focusing on creating an intuitive and appealing user experience.',
     },
     {
       step: 3,
-      title: 'Development & aunch',
+      title: 'Development & Launch',
       description: 'The approved design is brought to life with clean, efficient code. After rigorous testing, your project is deployed.',
     },
     {
       step: 4,
       title: 'Support & Growth',
-      description: 'I provide ongoing support and can help with future updates, ensuring your project continues to evolve and succeed.',
+      description: 'I provide ongoing support and can help with future updates, ensuring your project continues to succeed.',
     },
   ];
 
 export const testimonials = [
   {
-    quote: "Working with this developer was a game-changer for our business. The final product exceeded all our expectations, and the process was incredibly smooth. Highly recommended!",
+    quote: "Adeel is a game-changer. The final product exceeded all our expectations, and the process was incredibly smooth. Highly recommended!",
     name: 'Jane Doe',
     title: 'CEO, Tech Innovators Inc.',
     avatar: 'https://i.pravatar.cc/150?img=1'
   },
   {
-    quote: "Professional, creative, and highly skilled. The attention to detail and commitment to quality is evident in every aspect of the project. I couldn't be happier with the results.",
+    quote: "Professional, creative, and highly skilled. Adeel's attention to detail and commitment to quality is evident in every aspect of the project. I couldn't be happier with the results.",
     name: 'John Smith',
     title: 'Marketing Director, Creative Solutions',
     avatar: 'https://i.pravatar.cc/150?img=2'
   },
   {
-    quote: "An exceptional developer who truly understands user experience. The new website has significantly improved our user engagement and conversion rates. A pleasure to work with.",
+    quote: "An exceptional developer who truly understands user experience. The new website has significantly improved our user engagement. A pleasure to work with.",
     name: 'Emily Johnson',
     title: 'Product Manager, Digital Ventures',
     avatar: 'https://i.pravatar.cc/150?img=3'
@@ -115,6 +115,6 @@ export const testimonials = [
 
 export const socialLinks = [
     { name: 'GitHub', icon: Github, href: '#' },
-    { name: 'LinkedIn', icon: Linkedin, href: '#' },
+    { name: 'LinkedIn', icon: Linkedin, href: 'https://www.linkedin.com/in/adeel-ahmed-004002279' },
     { name: 'Twitter', icon: Twitter, href: '#' },
 ];

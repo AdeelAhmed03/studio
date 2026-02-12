@@ -52,7 +52,7 @@ export default function Navbar() {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
           <Link href="/" className="text-2xl font-bold tracking-wider">
-            Luminary
+            Adeel
           </Link>
 
           <nav className="hidden md:flex items-center space-x-2">

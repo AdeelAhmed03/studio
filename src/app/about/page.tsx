@@ -9,10 +9,10 @@ export default function AboutPage() {
           <div className="text-center mb-16">
             <Badge variant="outline" className="mb-4 text-sm font-semibold border-accent text-accent">About Me</Badge>
             <h1 className="font-headline text-4xl md:text-6xl font-extrabold tracking-tight">
-              A Passion for Building Beautiful & Functional Web Experiences
+              A Passion for Building Dynamic Web Applications
             </h1>
             <p className="mt-6 max-w-2xl mx-auto text-lg text-muted-foreground">
-              Discover the story, skills, and passion behind my work.
+              Discover the story, skills, and passion behind my work as a MERN Stack Developer.
             </p>
           </div>
 
@@ -20,8 +20,8 @@ export default function AboutPage() {
             <div className="md:col-span-1">
               <div className="relative w-full aspect-square rounded-full overflow-hidden shadow-lg border-4 border-accent/20 transition-all duration-300 hover:shadow-2xl hover:scale-105">
                 <Image
-                  src="https://i.pravatar.cc/500?img=7"
-                  alt="My Portrait"
+                  src="https://i.pravatar.cc/500?u=adeel-ahmed"
+                  alt="Adeel Ahmed's Portrait"
                   fill
                   style={{ objectFit: 'cover' }}
                   data-ai-hint="professional portrait"
@@ -30,16 +30,16 @@ export default function AboutPage() {
             </div>
             <div className="md:col-span-2 space-y-6 text-lg text-foreground/80">
               <p>
-                Hello! I'm a passionate and detail-oriented web developer with a love for creating clean, intuitive, and high-performance digital experiences. With several years in the industry, I've had the privilege of working with a diverse range of clients, from startups to established corporations, helping them achieve their goals through technology.
+                Hello! I'm Adeel Ahmed, an experienced MERN Stack Developer with a passion for creating dynamic and responsive web applications. I am proficient in both front-end and back-end development, with a strong focus on building efficient and scalable solutions.
               </p>
               <p>
-                My journey into web development started with a fascination for how things work on the internet. This curiosity quickly grew into a career where I could combine my problem-solving skills with my eye for design. I thrive on turning complex problems into simple, beautiful, and user-friendly solutions.
+                My journey into web development started with a fascination for how the modern web works. This curiosity quickly grew into a career where I could combine my problem-solving skills with my love for building great user experiences. I thrive on turning complex problems into simple, beautiful, and functional applications.
               </p>
               <p>
-                I specialize in front-end development using modern frameworks like React and Next.js, but I'm also proficient in backend technologies, allowing me to build full-stack applications. I believe in lifelong learning and constantly explore new technologies to stay at the forefront of the ever-evolving web landscape.
+                I specialize in the MERN stack (MongoDB, Express, React, and Node.js), and I'm highly proficient with technologies like Next.js, TypeScript, and Tailwind CSS. I believe in lifelong learning and constantly explore new technologies to stay at the forefront of the ever-evolving web landscape.
               </p>
               <p>
-                When I'm not coding, you can find me exploring new coffee shops, hiking in nature, or working on personal projects that push my creative boundaries.
+                When I'm not coding, you can find me exploring new tech blogs, contributing to open source, or working on personal projects that push my creative boundaries.
               </p>
             </div>
           </div>

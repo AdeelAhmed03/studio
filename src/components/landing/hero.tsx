@@ -27,11 +27,11 @@ export default function Hero() {
       
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <h1 className="hero-title font-headline text-5xl md:text-7xl lg:text-8xl font-extrabold tracking-tight">
-          Crafting Digital <br/>
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-accent">Excellence</span>
+          MERN Stack <br/>
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-accent">Developer</span>
         </h1>
         <p className="hero-subtitle mt-6 max-w-2xl mx-auto text-lg md:text-xl text-muted-foreground">
-          I'm a professional web developer specializing in creating stunning, high-performance websites and applications for international clients.
+          I'm Adeel Ahmed, a developer specializing in building dynamic and responsive web applications with the MERN stack.
         </p>
         <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
           <Link href="/contact" passHref className="hero-cta-primary">

@@ -14,8 +14,8 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: 'Luminary Portfolio | Professional Web Developer',
-  description: 'A modern, glassmorphism portfolio for a professional web developer targeting international clients.',
+  title: 'Adeel Ahmed | MERN Stack Developer',
+  description: 'Portfolio of Adeel Ahmed, a MERN Stack Developer specializing in building modern web applications.',
 };
 
 export default function RootLayout({

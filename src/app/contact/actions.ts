@@ -47,7 +47,7 @@ export async function sendEmail(prevState: State, formData: FormData): Promise<S
     await transporter.sendMail({
       from: `"${name}" <${email}>`, // This might be overridden by your email provider
       to: process.env.SMTP_RECIPIENT_EMAIL, // Your receiving email address
-      subject: `New Message from ${name} via Portfolio`,
+      subject: `New Message from ${name} via Portfolio (Adeel Ahmed)`,
       text: message,
       html: `
         <h1>New message from your portfolio contact form</h1>

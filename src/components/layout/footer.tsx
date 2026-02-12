@@ -9,9 +9,9 @@ export default function Footer() {
         <div className="flex flex-col md:flex-row justify-between items-center gap-8">
           <div className="text-center md:text-left">
             <Link href="/" className="text-3xl font-bold tracking-wider mb-2 block">
-              Luminary
+              Adeel
             </Link>
-            <p className="text-muted-foreground">Professional Web Developer</p>
+            <p className="text-muted-foreground">MERN Stack Developer</p>
           </div>
           
           <nav className="flex flex-wrap justify-center gap-4">
@@ -35,7 +35,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="mt-8 pt-8 border-t border-border/50 text-center text-muted-foreground text-sm">
-          <p>&copy; {new Date().getFullYear()} Luminary Portfolio. All Rights Reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Adeel Ahmed. All Rights Reserved.</p>
         </div>
       </div>
     </footer>
