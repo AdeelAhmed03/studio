@@ -1,9 +1,8 @@
+import React from 'react';
 import {
   Code,
   Globe,
   Palette,
-  Server,
-  Database,
   Github,
   Linkedin,
   Twitter,
@@ -12,11 +11,27 @@ import {
   DatabaseZap,
   BarChart,
   FunctionSquare,
-  Cloud,
-  Container,
-  Workflow,
-  FileText
 } from 'lucide-react';
+import {
+  PythonIcon,
+  FastApiIcon,
+  NextJSIcon,
+  ReactIcon,
+  NodeJSIcon,
+  MongoDBIcon,
+  ExpressIcon,
+  PostgreSQLIcon,
+  SupabaseIcon,
+  RLangIcon,
+  MarkdownIcon,
+  DockerIcon,
+  KubernetesIcon,
+  OpenAIIcon,
+  N8nIcon,
+  AWSIcon,
+  GoogleCloudIcon,
+  AzureIcon,
+} from './icons';
 
 export const navLinks = [
   { name: 'Home', href: '/' },
@@ -27,22 +42,24 @@ export const navLinks = [
 ];
 
 export const techStack = [
-  { name: 'Python', icon: Code },
-  { name: 'FastAPI', icon: Server },
-  { name: 'MERN Stack', icon: Code },
-  { name: 'Next.js', icon: Code },
-  { name: 'SQL', icon: Database },
-  { name: 'Neon Postgres', icon: Database },
-  { name: 'Supabase', icon: Database },
-  { name: 'R', icon: FunctionSquare },
-  { name: 'Markdown', icon: FileText },
-  { name: 'Docker', icon: Container },
-  { name: 'Kubernetes', icon: Container },
-  { name: 'OpenAI Agents', icon: BrainCircuit },
-  { name: 'n8n', icon: Workflow },
-  { name: 'AWS', icon: Cloud },
-  { name: 'Google GKE', icon: Cloud },
-  { name: 'Azure AKS', icon: Cloud },
+  { name: 'Python', icon: PythonIcon },
+  { name: 'FastAPI', icon: FastApiIcon },
+  { name: 'Next.js', icon: NextJSIcon },
+  { name: 'React', icon: ReactIcon },
+  { name: 'Node.js', icon: NodeJSIcon },
+  { name: 'MongoDB', icon: MongoDBIcon },
+  { name: 'Express.js', icon: ExpressIcon },
+  { name: 'PostgreSQL', icon: PostgreSQLIcon },
+  { name: 'Supabase', icon: SupabaseIcon },
+  { name: 'R', icon: RLangIcon },
+  { name: 'Markdown', icon: MarkdownIcon },
+  { name: 'Docker', icon: DockerIcon },
+  { name: 'Kubernetes', icon: KubernetesIcon },
+  { name: 'OpenAI', icon: OpenAIIcon },
+  { name: 'n8n', icon: N8nIcon },
+  { name: 'AWS', icon: AWSIcon },
+  { name: 'Google Cloud', icon: GoogleCloudIcon },
+  { name: 'Microsoft Azure', icon: AzureIcon },
 ];
 
 export const services = [
