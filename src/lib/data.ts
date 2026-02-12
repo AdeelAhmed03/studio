@@ -132,7 +132,7 @@ export const testimonials = [
 ];
 
 export const socialLinks = [
-    { name: 'GitHub', icon: Github, href: 'https://github.com/' },
+    { name: 'GitHub', icon: Github, href: 'https://github.com/AdeelAhmed03' },
     { name: 'LinkedIn', icon: Linkedin, href: 'https://www.linkedin.com/in/adeel-ahmed-004002279' },
-    { name: 'Twitter', icon: Twitter, href: '#' },
+    { name: 'Twitter', icon: Twitter, href: 'https://x.com/adeelahmed0347' },
 ];
