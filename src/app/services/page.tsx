@@ -16,16 +16,16 @@ export default function ServicesPage() {
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {services.map((service, index) => (
+            {services.map(({icon: Icon, title, description}, index) => (
                 <div
                 key={index}
                 className="group relative p-8 rounded-3xl bg-card/50 backdrop-blur-sm border border-accent/10 shadow-sm transition-all duration-300 hover:shadow-2xl hover:border-accent/30 hover:-translate-y-2 hover:bg-card"
                 >
                 <div className="mb-6 inline-block p-4 rounded-xl bg-accent/10 text-accent group-hover:bg-accent group-hover:text-primary-foreground transition-colors duration-300">
-                    {service.icon}
+                    <Icon className="h-10 w-10" />
                 </div>
-                <h3 className="text-2xl font-bold mb-3">{service.title}</h3>
-                <p className="text-muted-foreground">{service.description}</p>
+                <h3 className="text-2xl font-bold mb-3">{title}</h3>
+                <p className="text-muted-foreground">{description}</p>
                 <div className="absolute -bottom-4 -right-4 w-24 h-24 bg-accent/5 rounded-full blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                 </div>
             ))}

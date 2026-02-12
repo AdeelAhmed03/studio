@@ -5,10 +5,6 @@ import {
   Server,
   Smartphone,
   TrendingUp,
-  Award,
-  Users,
-  Briefcase,
-  MessageCircle,
   Github,
   Linkedin,
   Twitter,
@@ -23,42 +19,42 @@ export const navLinks = [
 ];
 
 export const techStack = [
-  { name: 'React', icon: <Code className="h-8 w-8 text-accent" /> },
-  { name: 'Next.js', icon: <Code className="h-8 w-8 text-accent" /> },
-  { name: 'TypeScript', icon: <Code className="h-8 w-8 text-accent" /> },
-  { name: 'Tailwind CSS', icon: <Palette className="h-8 w-8 text-accent" /> },
-  { name: 'Node.js', icon: <Server className="h-8 w-8 text-accent" /> },
-  { name: 'GSAP', icon: <TrendingUp className="h-8 w-8 text-accent" /> },
+  { name: 'React', icon: Code },
+  { name: 'Next.js', icon: Code },
+  { name: 'TypeScript', icon: Code },
+  { name: 'Tailwind CSS', icon: Palette },
+  { name: 'Node.js', icon: Server },
+  { name: 'GSAP', icon: TrendingUp },
 ];
 
 export const services = [
   {
-    icon: <Globe className="h-10 w-10" />,
+    icon: Globe,
     title: 'Web Development',
     description: 'Building responsive, high-performance websites from scratch with modern technologies.',
   },
   {
-    icon: <Smartphone className="h-10 w-10" />,
+    icon: Smartphone,
     title: 'App Development',
     description: 'Creating intuitive and engaging mobile applications for both iOS and Android platforms.',
   },
   {
-    icon: <Palette className="h-10 w-10" />,
+    icon: Palette,
     title: 'UI/UX Design',
     description: 'Designing user-centric interfaces that are both beautiful and easy to use.',
   },
   {
-    icon: <Server className="h-10 w-10" />,
+    icon: Server,
     title: 'Backend Solutions',
     description: 'Developing robust and scalable server-side logic and APIs to power your applications.',
   },
   {
-    icon: <TrendingUp className="h-10 w-10" />,
+    icon: TrendingUp,
     title: 'SEO Optimization',
     description: 'Improving your website’s visibility on search engines to attract more organic traffic.',
   },
   {
-    icon: <Code className="h-10 w-10" />,
+    icon: Code,
     title: 'Custom Solutions',
     description: 'Providing tailored development services to meet your unique business needs.',
   },
@@ -118,7 +114,7 @@ export const testimonials = [
 ];
 
 export const socialLinks = [
-    { name: 'GitHub', icon: <Github />, href: '#' },
-    { name: 'LinkedIn', icon: <Linkedin />, href: '#' },
-    { name: 'Twitter', icon: <Twitter />, href: '#' },
+    { name: 'GitHub', icon: Github, href: '#' },
+    { name: 'LinkedIn', icon: Linkedin, href: '#' },
+    { name: 'Twitter', icon: Twitter, href: '#' },
 ];

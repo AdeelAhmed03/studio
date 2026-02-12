@@ -25,10 +25,10 @@ export default function Footer() {
           </nav>
 
           <div className="flex items-center gap-4">
-            {socialLinks.map((social) => (
-                <Link key={social.name} href={social.href} target="_blank" rel="noopener noreferrer">
-                    <Button variant="ghost" size="icon" aria-label={social.name}>
-                        {social.icon}
+            {socialLinks.map(({ name, href, icon: Icon }) => (
+                <Link key={name} href={href} target="_blank" rel="noopener noreferrer">
+                    <Button variant="ghost" size="icon" aria-label={name}>
+                        <Icon />
                     </Button>
                 </Link>
             ))}

@@ -33,13 +33,13 @@ export default function TechStack() {
           POWERED BY A MODERN TECH STACK
         </h3>
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 max-w-4xl mx-auto">
-          {techStack.map((tech, index) => (
+          {techStack.map(({ name, icon: Icon }, index) => (
             <div
               key={index}
               className="tech-card flex flex-col items-center justify-center gap-3 p-6 rounded-2xl bg-white/50 backdrop-blur-sm border border-accent/10 shadow-sm transition-all duration-300 hover:shadow-lg hover:border-accent/30 hover:-translate-y-1"
             >
-              {tech.icon}
-              <span className="font-medium text-sm">{tech.name}</span>
+              <Icon className="h-8 w-8 text-accent" />
+              <span className="font-medium text-sm">{name}</span>
             </div>
           ))}
         </div>
