@@ -11,7 +11,11 @@ import {
   BrainCircuit,
   DatabaseZap,
   BarChart,
-  FunctionSquare
+  FunctionSquare,
+  Cloud,
+  Container,
+  Workflow,
+  FileText
 } from 'lucide-react';
 
 export const navLinks = [
@@ -23,12 +27,22 @@ export const navLinks = [
 ];
 
 export const techStack = [
-  { name: 'Agentic AI', icon: BrainCircuit },
-  { name: 'React', icon: Code },
+  { name: 'Python', icon: Code },
+  { name: 'FastAPI', icon: Server },
+  { name: 'MERN Stack', icon: Code },
   { name: 'Next.js', icon: Code },
   { name: 'SQL', icon: Database },
-  { name: 'Tableau', icon: BarChart },
+  { name: 'Neon Postgres', icon: Database },
+  { name: 'Supabase', icon: Database },
   { name: 'R', icon: FunctionSquare },
+  { name: 'Markdown', icon: FileText },
+  { name: 'Docker', icon: Container },
+  { name: 'Kubernetes', icon: Container },
+  { name: 'OpenAI Agents', icon: BrainCircuit },
+  { name: 'n8n', icon: Workflow },
+  { name: 'AWS', icon: Cloud },
+  { name: 'Google GKE', icon: Cloud },
+  { name: 'Azure AKS', icon: Cloud },
 ];
 
 export const services = [
