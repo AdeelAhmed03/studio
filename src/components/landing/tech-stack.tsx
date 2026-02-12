@@ -32,14 +32,14 @@ export default function TechStack() {
         <h3 className="text-center font-semibold text-lg text-muted-foreground tracking-wider mb-10">
           POWERED BY A MODERN TECH STACK
         </h3>
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 max-w-4xl mx-auto">
+        <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-8 gap-6 max-w-6xl mx-auto">
           {techStack.map(({ name, icon: Icon }, index) => (
             <div
               key={index}
               className="tech-card flex flex-col items-center justify-center gap-3 p-6 rounded-2xl bg-card/50 backdrop-blur-sm border border-accent/10 shadow-sm transition-all duration-300 hover:shadow-lg hover:border-accent/30 hover:-translate-y-2"
             >
               <Icon className="h-8 w-8 text-accent" />
-              <span className="font-medium text-sm">{name}</span>
+              <span className="font-medium text-sm text-center">{name}</span>
             </div>
           ))}
         </div>
