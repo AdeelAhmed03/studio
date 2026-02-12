@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "project-1",
+      "description": "A sleek and modern web application for project management.",
+      "imageUrl": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3ZWIlMjBhcHBsaWNhdGlvbnxlbnwwfHx8fDE3NzA3OTQzMTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "web application"
+    },
+    {
+      "id": "project-2",
+      "description": "An e-commerce platform with a clean user interface.",
+      "imageUrl": "https://images.unsplash.com/photo-1768987439371-d073ce176cf6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxlY29tbWVyY2UlMjBwbGF0Zm9ybXxlbnwwfHx8fDE3NzA4MjA2NzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ecommerce platform"
+    },
+    {
+      "id": "project-3",
+      "description": "A mobile app for tracking fitness goals and progress.",
+      "imageUrl": "https://images.unsplash.com/photo-1542641728-6ca359b085f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtb2JpbGUlMjBhcHB8ZW58MHx8fHwxNzcwODczOTgxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile app"
+    },
+    {
+      "id": "project-4",
+      "description": "A corporate website for a leading financial services company.",
+      "imageUrl": "https://images.unsplash.com/photo-1761735486549-5c2b19dfed09?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y29ycG9yYXRlJTIwd2Vic2l0ZXxlbnwwfHx8fDE3NzA4ODE2NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "corporate website"
+    },
+    {
+      "id": "project-5",
+      "description": "A creative portfolio for a digital artist.",
+      "imageUrl": "https://images.unsplash.com/photo-1564917380596-cef4a39f39c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjcmVhdGl2ZSUyMHBvcnRmb2xpb3xlbnwwfHx8fDE3NzA4ODE2NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "creative portfolio"
+    },
+    {
+      "id": "project-6",
+      "description": "A dashboard UI for data analytics.",
+      "imageUrl": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkYXNoYm9hcmQlMjB1aXxlbnwwfHx8fDE3NzA4MDQwMzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dashboard ui"
+    }
+  ]
 }
