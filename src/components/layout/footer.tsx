@@ -1,8 +1,17 @@
+'use client';
+
+import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { navLinks, socialLinks } from '@/lib/data';
 import { Button } from '@/components/ui/button';
 
 export default function Footer() {
+  const [year, setYear] = useState(new Date().getFullYear());
+
+  useEffect(() => {
+    setYear(new Date().getFullYear());
+  }, []);
+
   return (
     <footer className="bg-background/80 backdrop-blur-lg border-t border-white/10 mt-20">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
@@ -35,7 +44,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="mt-8 pt-8 border-t border-border/50 text-center text-muted-foreground text-sm">
-          <p>&copy; {new Date().getFullYear()} Adeel Ahmed. All Rights Reserved.</p>
+          <p>&copy; {year} Adeel Ahmed. All Rights Reserved.</p>
         </div>
       </div>
     </footer>
