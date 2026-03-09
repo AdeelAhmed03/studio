@@ -6,8 +6,8 @@ import Link from 'next/link';
 import gsap from 'gsap';
 import { useGSAP } from '@gsap/react';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { ArrowUpRight } from 'lucide-react';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
+import { ArrowUpRight, Github, ExternalLink } from 'lucide-react';
+import { projects } from '@/lib/data';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -15,11 +15,11 @@ export default function FeaturedProjects() {
     const container = useRef(null);
 
     useGSAP(() => {
-        gsap.fromTo('.section-header', 
+        gsap.fromTo('.section-header',
         { opacity: 0, y: 50 },
-        { 
-            opacity: 1, 
-            y: 0, 
+        {
+            opacity: 1,
+            y: 0,
             duration: 0.8,
             ease: 'power3.out',
             scrollTrigger: {
@@ -29,10 +29,10 @@ export default function FeaturedProjects() {
             }
         });
 
-        gsap.fromTo('.project-card', 
+        gsap.fromTo('.project-card',
         { opacity: 0, scale: 0.95, y: 50 },
-        { 
-            opacity: 1, 
+        {
+            opacity: 1,
             scale: 1,
             y: 0,
             duration: 0.6,
@@ -59,7 +59,7 @@ export default function FeaturedProjects() {
                     </p>
                 </div>
                 <div className="projects-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    {PlaceHolderImages.slice(0, 6).map((project, index) => (
+                    {projects.slice(0, 6).map((project) => (
                         <Link href="/portfolio" key={project.id} className="project-card group block">
                             <div className="relative overflow-hidden rounded-3xl bg-card border border-accent/10 shadow-sm transition-all duration-300 hover:shadow-2xl hover:border-accent/30 group-hover:-translate-y-2">
                                 <Image
